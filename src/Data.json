@@ -1,0 +1,226 @@
+[
+  {
+    "id": "1",
+    "name": "Sneakers1",
+    "category": "Sneakers",
+    "price": 200,
+    "Image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9wBljjiMsA1OVC8Dh5Mb1GZNGdcbucl8Ajg&s",
+    "description": "Comfortable everyday sneakers with a clean design."
+  },
+  {
+    "id": "2",
+    "name": "Sneakers2",
+    "category": "Sneakers",
+    "price": 200,
+    "Image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9jMOZbg2JWNA5z0FVc_lCCZuwpexjJ-i92A&s",
+    "description": "Stylish sneakers perfect for casual outfits."
+  },
+  {
+    "id": "3",
+    "name": "Sneakers3",
+    "category": "Sneakers",
+    "price": 200,
+    "Image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTrKl3H15x6-U-uz33L9L6cBw6RXiPpgH-lQ&s",
+    "description": "Durable sneakers designed for all-day wear."
+  },
+  {
+    "id": "4",
+    "name": "Sneakers4",
+    "category": "Sneakers",
+    "price": 200,
+    "Image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa6ntv_JwUvSNiEHciYt9DzxAUQf9Oa--9gg&s",
+    "description": "Lightweight sneakers with breathable material."
+  },
+  {
+    "id": "5",
+    "name": "Sneakers5",
+    "category": "Sneakers",
+    "price": 200,
+    "Image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBInMaRaIYtmM4HM6OJZp-2YWeDyJQtioJtA&s",
+    "description": "Modern sneakers great for both sport and fashion."
+  },
+  {
+    "id": "6",
+    "name": "Sneakers6",
+    "category": "Sneakers",
+    "price": 200,
+    "Image": "https://ng.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/33/2500362/1.jpg?0091",
+    "description": "Trendy sneakers ideal for urban streetwear looks."
+  },
+  {
+    "id": "7",
+    "name": "Clothes1",
+    "category": "Clothes",
+    "price": 200,
+    "Image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGW1-sl_Zg0HzQJw1dfSeVnVkjhQtoHBgCjw&s",
+    "description": "Casual outfit perfect for everyday wear."
+  },
+  {
+    "id": "8",
+    "name": "Clothes2",
+    "category": "Clothes",
+    "price": 200,
+    "Image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwd_bVSwjFB55-5RfEdBGq3OaZ9HPOGJCB1A&s",
+    "description": "Comfortable and breathable casual wear."
+  },
+  {
+    "id": "9",
+    "name": "Clothes3",
+    "category": "Clothes",
+    "price": 200,
+    "Image": "https://ng.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/34/9003812/2.jpg?3189",
+    "description": "Trendy joggers suitable for workouts or lounging."
+  },
+  {
+    "id": "10",
+    "name": "Clothes4",
+    "category": "Clothes",
+    "price": 200,
+    "Image": "https://www.cartrollers.com/wp-content/uploads/2022/05/CLASSIC-UNISEX-JOGGER-TROUSERS-2.jpeg",
+    "description": "Classic joggers with a unisex fit and soft fabric."
+  },
+  {
+    "id": "11",
+    "name": "Clothes5",
+    "category": "Clothes",
+    "price": 200,
+    "Image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDquKFmyvujvlH4RgSXpSsOwYRoHv8wP_Rpw&s",
+    "description": "Simple and versatile clothing piece for daily use."
+  },
+  {
+    "id": "12",
+    "name": "Clothes6",
+    "category": "Clothes",
+    "price": 200,
+    "Image": "https://www.cartrollers.com/wp-content/uploads/2022/05/CLASSIC-UNISEX-JOGGER-TROUSERS.jpeg",
+    "description": "Soft joggers designed for comfort and movement."
+  },
+  {
+    "id": "13",
+    "name": "Clothes7",
+    "category": "Clothes",
+    "price": 200,
+    "Image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYkWeo6260xTqMsH38IJG6xSsa2wJZN6jqmw&s",
+    "description": "Lightweight and fashionable clothing for outings."
+  },
+  {
+    "id": "14",
+    "name": "Jewellry1",
+    "category": "Jewellry",
+    "price": 200,
+    "Image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH4l6xADmBZ2ixojeOtQrAEbI-WEuqltICaQ&s",
+    "description": "Elegant jewelry piece to complement your style."
+  },
+  {
+    "id": "15",
+    "name": "Jewellry2",
+    "category": "Jewellry",
+    "price": 200,
+    "Image": "https://i.ebayimg.com/images/g/c3YAAOSwUMhkiacu/s-l1600.webp",
+    "description": "Shiny and bold design perfect for special events."
+  },
+  {
+    "id": "16",
+    "name": "Jewellry3",
+    "category": "Jewellry",
+    "price": 200,
+    "Image": "https://4cs.gia.edu/wp-content/uploads/2018/05/229678-990x500-diamond-stud-earrings.jpg",
+    "description": "Diamond stud earrings with timeless elegance."
+  },
+  {
+    "id": "17",
+    "name": "Jewellry4",
+    "category": "Jewellry",
+    "price": 200,
+    "Image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTROk5fksY0JJ8hIG7EbPLvIjRi4GmTz_AAvw&s",
+    "description": "Chic earrings made to add sparkle to any outfit."
+  },
+  {
+    "id": "18",
+    "name": "Jewellry5",
+    "category": "Jewellry",
+    "price": 200,
+    "Image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGzNoak1FSYOY9Yh9SB6Y4e06KUWFfXEoeZQ&s",
+    "description": "Simple yet classy jewelry for daily wear."
+  },
+  {
+    "id": "19",
+    "name": "Furniture1",
+    "category": "Furniture",
+    "price": 200,
+    "Image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLQZ2H32OAWEabr_FSprYQ9OIFrC1zo4REog&s",
+    "description": "Modern furniture ideal for home or office spaces."
+  },
+  {
+    "id": "20",
+    "name": "Furniture2",
+    "category": "Furniture",
+    "price": 200,
+    "Image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSydYyESI58D2GgytphUstWNEHADW0xIsR8bQ&s",
+    "description": "Stylish and comfortable living room furniture."
+  },
+  {
+    "id": "21",
+    "name": "Furniture3",
+    "category": "Furniture",
+    "price": 200,
+    "Image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLRagBveqf_wEhPC85_X5p0S5aCznTd-4swQ&s",
+    "description": "Space-saving furniture with elegant finish."
+  },
+  {
+    "id": "22",
+    "name": "Furniture4",
+    "category": "Furniture",
+    "price": 200,
+    "Image": "https://image.made-in-china.com/202f0j00zqUhlsJtEnrN/Velvet-Fabric-Sofa-W-Stainless-Leg-for-Living-Room-Furnitur.webp",
+    "description": "Velvet sofa with stainless legs for luxury feel."
+  },
+  {
+    "id": "23",
+    "name": "Furniture5",
+    "category": "Furniture",
+    "price": 200,
+    "Image": "https://ergonomia.com/cdn/shop/products/le-mura-modular-system-curated-commercial-furniture-solutions-276757_798x798.jpg?v=1669675477",
+    "description": "Modular furniture perfect for customizable setups."
+  },
+  {
+    "id": "24",
+    "name": "Samsung S23 Ultra",
+    "category": "Phones",
+    "price": 200,
+    "Image": "https://www-konga-com-res.cloudinary.com/w_auto,f_auto,fl_lossy,dpr_auto,q_auto/media/catalog/product/H/M/67343_1675784083.jpg",
+    "description": "Flagship Samsung smartphone with high-end features."
+  },
+  {
+    "id": "25",
+    "name": "Iphone12",
+    "category": "Phones",
+    "price": 200,
+    "Image": "https://ng.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/84/9337102/1.jpg?4865",
+    "description": "Reliable and sleek iPhone with great performance."
+  },
+  {
+    "id": "26",
+    "name": "IphoneX",
+    "category": "Phones",
+    "price": 200,
+    "Image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSEu51wJJmnZgTnbNcLPZBICU9qHU8IfY2wA&s",
+    "description": "Classic iPhone model with smooth user experience."
+  },
+  {
+    "id": "27",
+    "name": "Oppo reno 6",
+    "category": "Phones",
+    "price": 200,
+    "Image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSk0UFQ7PIDExOc97bZoAw3FKVqAT9kUe4VGg&s",
+    "description": "Oppo phone with sleek design and fast charging."
+  },
+  {
+    "id": "28",
+    "name": "Tecno CAMON 30",
+    "category": "Phones",
+    "price": 200,
+    "Image": "https://d3fyizz0b46qgr.cloudfront.net/global/phones/camon30/30premier/800/20231034.png",
+    "description": "Tecno smartphone with powerful camera features."
+  }
+]
